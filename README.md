@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Radwa Amr 👋
 
-<!--
-**Radwa-Amr/Radwa-Amr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+A data science and machine learning enthusiast who loves turning data into meaningful insights and smart solutions.
+Feel free to explore my work and projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 My Portfolio  
+Check out my personal portfolio website here:  
+🔗 https://radwa-amr.github.io/portfolio/
+
+## 📫 Connect with Me  
+Always happy to collaborate, learn, and share ideas!
